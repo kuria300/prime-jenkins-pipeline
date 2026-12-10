@@ -1,0 +1,27 @@
+pipeline {
+    agent { label "master-apps"}
+    
+
+    environment {
+        NODE_ENV ='production'
+        APP_NAME= "prime-cuts"
+    }
+
+    stages {
+        stage('Backend') {
+           steps {
+             script {
+
+             }
+           }
+        }
+
+        stage('frontend') {
+            steps {
+                script {
+
+                }
+            }
+        }
+    }
+}
